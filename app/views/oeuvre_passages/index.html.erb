@@ -1,0 +1,16 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Oeuvre passages" %>
+
+<h1>Oeuvre passages</h1>
+
+<div id="oeuvres_passages">
+  <% @oeuvres_passages.each do |oeuvre_passage| %>
+    <%= render oeuvre_passage %>
+    <p>
+      <%= link_to "Show this oeuvre passage", oeuvre_passage %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New oeuvre passage", new_oeuvre_passage_path %>

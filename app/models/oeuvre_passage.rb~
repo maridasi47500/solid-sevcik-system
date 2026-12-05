@@ -1,0 +1,2 @@
+class OeuvrePassage < ApplicationRecord
+end

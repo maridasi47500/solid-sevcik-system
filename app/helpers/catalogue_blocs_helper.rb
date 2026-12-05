@@ -1,0 +1,2 @@
+module CatalogueBlocsHelper
+end

@@ -1,0 +1,17 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  opus_analyse: MyString
+  oeuvre_titre: MyString
+  passage_ref: MyString
+  categorie_technique: MyString
+  lilypond_extrait: MyText
+  notes_analyse: MyText
+
+two:
+  opus_analyse: MyString
+  oeuvre_titre: MyString
+  passage_ref: MyString
+  categorie_technique: MyString
+  lilypond_extrait: MyText
+  notes_analyse: MyText

@@ -1,0 +1,69 @@
+<%= form_with(model: catalogue_bloc) do |form| %>
+  <% if catalogue_bloc.errors.any? %>
+    <div style="color: red">
+      <h2><%= pluralize(catalogue_bloc.errors.count, "error") %> prohibited this catalogue_bloc from being saved:</h2>
+
+      <ul>
+        <% catalogue_bloc.errors.each do |error| %>
+          <li><%= error.full_message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div>
+    <%= form.label :categorie_technique, style: "display: block" %>
+    <%= form.text_field :categorie_technique, style: (params[:action] == "new" ? "background: grey;" : ""), readonly: (params[:action] == "new" ? "readonly" : ""), value: "violin" %>
+  </div>
+
+  <div>
+    <%= form.label :opus, style: "display: block" %>
+    <%= form.text_field :opus %>
+  </div>
+
+  <div>
+    <%= form.label :book, style: "display: block" %>
+    <%= form.text_field :book %>
+  </div>
+
+  <div>
+    <%= form.label :part, style: "display: block" %>
+    <%= form.text_field :part %>
+  </div>
+
+  <div>
+    <%= form.label :texte_no, style: "display: block" %>
+    <%= form.text_field :texte_no %>
+  </div>
+
+  <div>
+    <%= form.label :bloc_no, style: "display: block" %>
+    <%= form.text_field :bloc_no %>
+  </div>
+
+  <div>
+    <%= form.label :nom_titre, style: "display: block" %>
+    <%= form.text_field :nom_titre, readonly: (params[:action] == "new" ? "readonly" : ""), style: (params[:action] == "new" ? "background: grey;" : ""), value: "violon" %>
+  </div>
+
+  <div>
+    <%= form.label :lilypond_code, style: "display: block" %>
+    <%= form.textarea :lilypond_code, style: (params[:action] == "new" ? "background: grey;" : ""), readonly: (params[:action] == "new" ? "readonly" : "") %>
+  </div>
+
+  <div>
+    <%= form.label :notes_pedagogiques, style: "display: block" %>
+    <%= form.textarea :notes_pedagogiques, style: (params[:action] == "new" ? "background: grey;" : ""), readonly: (params[:action] == "new" ? "readonly" : "") %>
+  </div>
+  <%if params[:action] == "new"%>
+  <div>
+    <%= form.label :scansevcikbook, style: "display: block" %>
+    <p>scan le livre sevcik que tu as entré dans les cases (opus, book, part etc) </p>
+    <%= form.file_field :scansevcikbook %>
+  </div>
+  <%end%>
+
+  <div>
+    <%= form.submit %>
+  </div>
+<% end %>

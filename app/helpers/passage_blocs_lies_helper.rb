@@ -1,0 +1,2 @@
+module PassageBlocsLiesHelper
+end

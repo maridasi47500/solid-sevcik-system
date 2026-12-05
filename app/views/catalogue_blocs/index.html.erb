@@ -1,0 +1,16 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Catalogue blocs" %>
+
+<h1>Catalogue blocs</h1>
+
+<div id="catalogue_blocs">
+  <% @catalogue_blocs.each do |catalogue_bloc| %>
+    <%= render catalogue_bloc %>
+    <p>
+      <%= link_to "Show this catalogue bloc", catalogue_bloc %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New catalogue bloc", new_catalogue_bloc_path %>

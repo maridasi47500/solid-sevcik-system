@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @oeuvre_passage %>
+
+<div>
+  <%= link_to "Edit this oeuvre passage", edit_oeuvre_passage_path(@oeuvre_passage) %> |
+  <%= link_to "Back to oeuvre passages", oeuvres_passages_path %>
+
+  <%= button_to "Destroy this oeuvre passage", @oeuvre_passage, method: :delete %>
+</div>

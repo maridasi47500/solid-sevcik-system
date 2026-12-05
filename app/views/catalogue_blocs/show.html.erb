@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @catalogue_bloc %>
+
+<div>
+  <%= link_to "Edit this catalogue bloc", edit_catalogue_bloc_path(@catalogue_bloc) %> |
+  <%= link_to "Back to catalogue blocs", catalogue_blocs_path %>
+
+  <%= button_to "Destroy this catalogue bloc", @catalogue_bloc, method: :delete %>
+</div>

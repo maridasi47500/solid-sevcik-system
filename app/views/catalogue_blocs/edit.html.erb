@@ -1,0 +1,12 @@
+<% content_for :title, "Editing catalogue bloc" %>
+
+<h1>Editing catalogue bloc</h1>
+
+<%= render "form", catalogue_bloc: @catalogue_bloc %>
+
+<br>
+
+<div>
+  <%= link_to "Show this catalogue bloc", @catalogue_bloc %> |
+  <%= link_to "Back to catalogue blocs", catalogue_blocs_path %>
+</div>

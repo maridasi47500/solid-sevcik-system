@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @passage_bloc_lie %>
+
+<div>
+  <%= link_to "Edit this passage bloc lie", edit_passage_bloc_lie_path(@passage_bloc_lie) %> |
+  <%= link_to "Back to passage bloc lies", passage_blocs_lies_path %>
+
+  <%= button_to "Destroy this passage bloc lie", @passage_bloc_lie, method: :delete %>
+</div>

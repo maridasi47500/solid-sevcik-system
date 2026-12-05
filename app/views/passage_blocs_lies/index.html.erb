@@ -1,0 +1,16 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Passage bloc lies" %>
+
+<h1>Passage bloc lies</h1>
+
+<div id="passage_blocs_lies">
+  <% @passage_blocs_lies.each do |passage_bloc_lie| %>
+    <%= render passage_bloc_lie %>
+    <p>
+      <%= link_to "Show this passage bloc lie", passage_bloc_lie %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New passage bloc lie", new_passage_bloc_lie_path %>
