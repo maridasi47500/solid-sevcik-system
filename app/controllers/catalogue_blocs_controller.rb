@@ -1,5 +1,5 @@
 class CatalogueBlocsController < ApplicationController
-  before_action :set_catalogue_bloc, only: %i[ show edit update destroy ]
+  before_action :set_catalogue_bloc, only: %i[ show edit update destroy ] 
 
   # GET /catalogue_blocs or /catalogue_blocs.json
   def index
@@ -19,14 +19,17 @@ class CatalogueBlocsController < ApplicationController
   def edit
   end
 
+  def scanresults
+  end
   # POST /catalogue_blocs or /catalogue_blocs.json
   def create
     @catalogue_bloc = CatalogueBloc.new(catalogue_bloc_params)
 
     respond_to do |format|
       if @catalogue_bloc.save
-        format.html { redirect_to @catalogue_bloc, notice: "Catalogue bloc was successfully created." }
-        format.json { render :show, status: :created, location: @catalogue_bloc }
+        #format.html { redirect_to @catalogue_bloc, notice: "Catalogue bloc was successfully created." }
+        format.html { render :scanresults, status: :unprocessable_entity }
+        #format.json { render :show, status: :created, location: @catalogue_bloc }
       else
         format.html { render :new, status: :unprocessable_content }
         format.json { render json: @catalogue_bloc.errors, status: :unprocessable_content }
@@ -65,6 +68,6 @@ class CatalogueBlocsController < ApplicationController
 
     # Only allow a list of trusted parameters through.
     def catalogue_bloc_params
-      params.expect(catalogue_bloc: [ :categorie_technique, :opus, :book, :part, :texte_no, :bloc_no, :nom_titre, :lilypond_code, :notes_pedagogiques ])
+      params.expect(catalogue_bloc: [ :categorie_technique, :opus, :book, :part, :texte_no, :bloc_no, :nom_titre, :lilypond_code, :notes_pedagogiques, :scansevcikbook ])
     end
 end

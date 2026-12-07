@@ -1,0 +1,14 @@
+<h1>resultat du scan du livre de Sevcik</h1>
+
+<%begin%>
+<%@catalogue_bloc.scanresults.split("\n").each do |g|%>
+<div>
+<input type="checkbox" />
+<%=g%>
+</div>
+<%rescue => e%>
+haha
+<%end%>
+<%rescue => e%>
+:(
+<%end%>
