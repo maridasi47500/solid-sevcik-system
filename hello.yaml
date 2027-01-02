@@ -1,0 +1,398 @@
+catalog:
+  composer: "Otakar Ševčík"
+  works:
+    - opus: "Op. 1"
+      title: "School of Violin Technique"
+      books:
+        - number: 1
+          title: "Exercises in 1st Position"
+          year: 1881
+        - number: 2
+          title: "Exercises in the 2nd, 3rd, 4th, 5th, 6th, and 7th positions"
+          year: 1881
+        - number: 3
+          title: "Exercises on the shift combining the various positions"
+          year: 1881
+        - number: 4
+          title: "Exercises in double, triple, and quadruple stoppings, pizzicato, and harmonics"
+          year: 1881
+
+    - opus: "Op. 2"
+      title: "School of Bowing Technique"
+      details: "6 books, published 1894 by Hug (Prague branch)"
+
+    - opus: "Op. 3"
+      title: "40 Variations - from the Violin Studies"
+      year: 1892
+      published: 1893
+      description: "Supplement for Op. 2, and exercises for bowing in an easy style."
+      adaptations_and_arrangements:
+        - author: "Hanuš Trneček"
+          title: "Accompanied Piano"
+          year: 1898
+          publisher: "Bosworth & Co., Leipzig"
+        - author: "Max Kaempfert"
+          title: "Accompanied Violin Part"
+          year: 1910
+          publisher: "Bosworth, Leipzig"
+        - author: "L. R. Feuillard"
+          title: "Transcription for the Violoncello"
+          year: 1904
+          publisher: "Bosworth, Leipzig"
+
+    - opus: "Op. 4"
+      title: "Expansion of the Fingers"
+      year: 1999
+      publisher: "ARCO IRIS, Prague"
+      editor: "Prof. J. Foltýn (Prague Conservatoire)"
+      details: "41 examples, and the stretching of the 2nd, 3rd, and 4th fingers. Remained in manuscript until 1999."
+
+    - opus: "Op. 5"
+      title: "Preparation for 24 Etudes or Caprices, Op.35, by Jakob Dont"
+      year: 1912
+      details: "Remained in manuscript until later revised by J. Kocian."
+
+    - opus: "Op. 6"
+      title: "Violin School for Beginners"
+      year: 1904
+      details: "Seven books of exercises based on the half tone system, including the Little Ševčík, and the melodic notes as the supplement for Op. 6, 1909."
+      volumes:
+        - number: 2 
+          parts:
+            - number: 7 
+              title: "the connecting of positions"
+              studies:
+                - number: 11
+                  title: practice both legato and detach
+                  positions: 
+                    - number: 3 et 4e position
+                      variations:
+                        - codelilypond: "g a b"
+                    - number: 2 et 4e position
+                      variations:
+                        - codelilypond: "g a b"
+                          advice:
+                            - content: "press down the string when the finger glides downwards"
+                    
+                    
+                - number: 10
+                  title: combining of the 1st position with the harmonic note of the first position
+                  examples:
+                    - codelilypond: "d fis a"
+                    - codelilypond: "b c d"
+                  transition_finger_examples:
+                    - codelilypond: "d fis a"
+                      transition_finger_code: "a b c"
+                    - codelilypond: "b c d"
+                      transition_finger_code: "a b c"
+                    
+        - number: 1 
+          parts:
+            - number: 3 
+              title: "combination of the preceding semi tones 0-1, 1-2 et 2-3rd finger"
+              studies:
+                - number: 29
+                  title: broken chords
+                  scales:
+                    - name: d major
+                      examples:
+                        - codelilypond: "d fis a"
+                - number: 28
+                  title: C major scale in the whole extent of the 1st position
+                  intervals:
+                    - name: tierces
+                      examples:
+                        - codelilypond: "g a b c"
+      sections:
+        - range: "1 – 5"
+          description: "Exercises in the 1st position."
+        - range: "6"
+          description: "Exercises preparatory to the 2nd, 3rd, and 4th positions."
+        - range: "7"
+          description: "5th position, combining the various positions."
+
+    - opus: "Op. 7"
+      title: "Violin Studies - Preparation for Trill Exercises and Development in Double Stopping"
+      year: 1898
+      publisher: "Bosworth, Leipzig"
+      parts:
+        - number: 1
+          title: "Exercises in the 1st position."
+        - number: 2
+          title: "Exercises de trille in the 2nd, 3rd, 4th, 5th, and 6th positions."
+          studies:
+            - number: 1
+              variantes:
+                - number: 1
+                  codelilypond: "g2 a2 b2 a2"
+              bars:
+                - codelilypond: ""
+            
+          
+
+    - opus: "Op. 8"
+      title: "Change of Positions and Preparatory Scale Studies in 3 Octaves"
+      year: 1892
+      publisher: "Hug Committee, Leipzig"
+      transcriptions:
+        - author: "Haidee and Helen Boyd"
+          instrument: "violoncello"
+          year: 1929
+          publisher: "Bosworth, Leipzig"
+
+    - opus: "Op. 9"
+      title: "Preparatory Exercises in Double-Stopping for the Violin"
+      year: 1898
+      publisher: "Bosworth, Leipzig"
+      details: "Exercises in seconds, thirds, fourths, sixths, octaves, tenths, and harmonics."
+      transcriptions:
+        - author: "L. R. Feuillard"
+          instrument: "violoncello"
+          year: 1909
+          publisher: "Bosworth, Leipzig"
+
+    - opus: "Op. 10"
+      title: "6 Czech Dances and Airs for violin and piano"
+      years: "1898–1903"
+      publisher: "Bosworth, Leipzig"
+      note: "Based on national songs and popular social songs in Czechoslovakia."
+      pieces:
+        - number: 1
+          name: "The girl with blue eyes (Holka modroöka)"
+          dedication: "J. Kubelík"
+        - number: 2
+          name: "When I used to come to you"
+          dedication: "J. Kubelík"
+        - number: 3
+          name: "Untitled"
+          dedication: "J. Kubelík"
+        - number: 4
+          name: "Fantasy"
+        - number: 5
+          name: "Břetislav"
+        - number: 6
+          name: "Furiant"
+          dedication: "J. Kubelík"
+
+    - opus: "Op. 10a"
+      title: "Czech Dance No.7 (accompanied piano)"
+      year: 1928
+      location: "Benátky"
+      publisher: "J. Stožický"
+      dedication: "J. Kocian"
+      note: "Based on national songs and popular social songs in Czechoslovakia."
+
+    - opus: "Op. 11"
+      title: "School of Intonation on an Harmonic Basis for Violin in 14 parts"
+      year: 1922
+      publisher: "Harms, New York"
+
+    - opus: "Op. 12"
+      title: "School of Double Stopping"
+      status: "manuscript"
+
+    - opus: "Op. 13"
+      title: "School of Arpeggios and Modulations"
+      status: "manuscript"
+
+    - opus: "Op. 14"
+      title: "School of Chords"
+      status: "manuscript"
+
+    - opus: "Op. 15"
+      title: "School of Flageolets (Harmonics) and Pizzicatos"
+      status: "manuscript"
+      note: "Op. 12 through Op. 15 together form the 'School for Virtuosos'. The manuscript was submitted in 1921 to Harms in New York, but never published, though Ševčík was paid for it."
+
+    - opus: "Op. 16"
+      title: "School of Interpretation for the Violin"
+      years: "1929–1932"
+      parts_count: 2
+      publisher: "Oldřich Pazdírek, Brno"
+      description: "45 pieces in 2 parts, with technical studies"
+      parts:
+        - part_number: 1
+          title: "Introduction to Solo Playing (1-30)"
+          pieces:
+            - number: 1
+              source: "Rode: Melody, Concerto No.6, 1st Movement"
+              focus: "Styles of bowings on eighths"
+            - number: 2
+              source: "Rode: Introduction to Rondo Concerto No.6"
+              focus: "Styles of bowing on eighths in 6/8 time"
+            - number: 3
+              source: "Fiorillo: Andante, Etude No.13"
+              focus: "Shifting of position in various forms"
+            - number: 4
+              source: "Wieniawsky-Warlamoff: Romance from Souvenir de Moscou"
+              focus: "Bowing styles on triplets"
+            - number: 5
+              source: "Ševčík: Andante on the G string, Op.10/5"
+              focus: "Rhythmic studies"
+            - number: 6
+              source: "Leclair: Sarabande"
+              focus: "Introduction into 3/2 measure. Bowings for legato, martelé and staccato"
+            - number: 7
+              source: "Paganini: Theme from Non piú mesta"
+              focus: "Repeated raising of the bow at the up-stroke"
+            - number: 8
+              source: "Mendelssohn: Melody in G, Concerto E-minor I"
+              focus: "Shading and nuance of the tone"
+            - number: 9
+              source: "Rode: Adagio, Concerto No.7"
+              focus: "Studies on the G String"
+            - number: 10
+              source: "Rust: Gigue"
+              focus: "Bowing style Spiccato"
+            - number: 11
+              source: "Beethoven: Melody G-minor, Concerto in D-major III"
+              focus: "Rhythmical exercices in 6/8 time"
+            - number: 12
+              source: "Rode: Adagio, Concerto No.6"
+            - number: 13
+              source: "Wieniawski: Theme original from Op.15"
+              focus: "Drawn and sharp notes by turns"
+            - number: 14
+              source: "Ševčík: Introduction to the natural and artificial harmonic tones"
+            - number: 15
+              source: "Spohr: Introduction to I. Movement, Concerto No.2"
+            - number: 16
+              source: "Ernst: Melodic Scene in A-major from the III. Concerto in F-sharp minor"
+            - number: 17
+              source: "Rode: Introduction and Melody to the Concerto No.7-III"
+              focus: "on the dotted rhythm"
+            - number: 18
+              source: "Molique: F-major Melody, Concerto No.5-I"
+              focus: "Bowing styles accompanied by 2nd violin"
+            - number: 19
+              source: "Beethoven: Rondo theme from the Violin Concerto"
+            - number: 20
+              source: "Spohr: Marchscene, Concerto No.8-III"
+            - number: 21
+              source: "Viotti: Melody with Double-Stop Passages, Concerto No.18-I"
+            - number: 22
+              source: "Wieniawski: Cantabile A-major Concerto 1-I"
+              focus: "Rhythmical exercices in triplets"
+            - number: 23
+              source: "Vieuxtemps: Theme from the Fantasia Appassionata"
+              focus: "Softness of the tone"
+            - number: 24
+              source: "Paganini: Theme from I Palpiti"
+              focus: "Shading of the tone"
+            - number: 25
+              source: "Viotti: Rondo with Double-Stop Passage, Concerto No.28"
+            - number: 26
+              source: "Wieniawski: Theme form Carneval Russe"
+            - number: 27
+              source: "Molique: Ricochet-Scene from the Concerto No.5-III"
+            - number: 28
+              source: "Ernst: Andante from the Hung. Melodies"
+              focus: "Graded Studies of tone"
+            - number: 29
+              source: "Wieniawski: Melody with Octaves from the Concerto No.1-III"
+            - number: 30
+              source: "Paganini: 7 Variations from the Carneval of Venice"
+              focus: "Rhythmical Studies"
+
+        - part_number: 2
+          title: "Introduction to Virtuoso Playing (31-45)"
+          pieces:
+            - number: 31
+              source: "Vieuxtemps: Serenade A-major on the G-string, Concerto No.1-III"
+              supplementary_study: "Ševčík: Andante, Op.10/4 (Changing of tempo moderato and quick)"
+            - number: 32
+              source: "Beriot: Melody in Octaves, Concerto No.9-I (Independence of the fingers)"
+              supplementary_study: "Tartini: Larghetto from the Devil's Sonata (Independence of the fingers)"
+            - number: 33
+              source: "Ševčík: Theme in Octaves Op.10/4 (Preparation for the sautillé and glissando)"
+              supplementary_study: "Paganini: Secondary Subject form the Concerto No.2-II"
+            - number: 34
+              source: "Beriot: Adagio from the Concerto No.7 (Chain-trills)"
+              supplementary_study: "Laub: Melody and Octaves from the Polonaise in virtuoso form (Study of Nimbleness)"
+            - number: 35
+              source: "Tartini: Largo and Allegro from the G-minor Sonata"
+              focus: "Double-stops and suppleness of the wrist"
+            - number: 36
+              source: "Beriot: Air varié No.1"
+              focus: "Double-stops and Chords in virtuoso form"
+            - number: 37
+              source: "Rust: Gigue for Solo Violin (Pizzicato with the left hand)"
+              supplementary_study: "Rust: Courante (Suppleness of wrist in crossing two and three strings)"
+            - number: 38
+              source: "Spohr: Larghetto in Double-Stops"
+              focus: "Third double-stops in virtuoso form"
+            - number: 39
+              source: "Vieuxtemps: Andante sostenuto from the Concerto No.2"
+              focus: "Pliancy of Bowing"
+            - number: 40
+              source: "Wieniawski: Scherzo -Tarantelle"
+            - number: 41
+              source: "Sarasate: Gipsy-Melodies"
+            - number: 42
+              source: "Ernst: Hungarian Melodies"
+            - number: 43
+              source: "Bazzini: Dance of Gnomes"
+            - number: 44
+              source: "Paganini: Moses-Fantasy"
+            - number: 45
+              source: "Paganini: Witches Dance"
+
+    - opus: "Op. 17"
+      title: "Elaborate Studies on Wieniawski's 2nd Violin Concerto"
+      year: 1929
+      publisher: "Oldřich Pazdírek, Brno"
+
+    - opus: "Op. 18"
+      title: "Analytical Studies for Concerto in D, Op. 77 by J. Brahms"
+      year: 1931
+      publisher: "Oldřich Pazdírek, Brno"
+
+    - opus: "Op. 19"
+      title: "Elaborate Studies and Analysis bar to bar to P. I. Tchaikovsky Op.35 Concerto in D Major"
+      year: 1931
+      publisher: "Oldřich Pazdírek, Brno"
+      quote:
+        author: "David Oistrakh"
+        year: 1947
+        text: "Otakar Ševčík is proposing studies not only for managing technical difficulties of the Concerto but also for mastering the rhythmical harmony of the performance. This is especially important while performing the Concerto with orchestral accompaniment. A lot of attention is paid to these studies, and also to the exactness and logic of dynamic nuances of performance."
+
+    - opus: "Op. 20"
+      title: "Elaborate Studies and Analysis of Paganini Allegro Concerto No.1"
+      year: 1932
+      publisher: "Oldřich Pazdírek, Brno"
+
+    - opus: "Op. 21"
+      title: "Analytical Studies for Concerto in e, Op. 64 by F. Mendelssohn"
+      year: 1931
+      publisher: "Oldřich Pazdírek, Brno"
+      note: "Op. 16 through Op. 21 cover two violin parts and the piano score."
+
+    - opus: "Op. 22"
+      title: "Change of Positions in Single and Double Stoppings"
+      status: "manuscript"
+
+    - opus: "Op. 23"
+      title: "Chromatics in all positions"
+      status: "manuscript"
+
+    - opus: "Op. 24"
+      title: "Left Hand Pizzicato with Simultaneous Right Hand Arco Technique"
+      status: "manuscript"
+      note: "Released only recently"
+
+    - opus: "Op. 25"
+      title: "Studies on the Cadenza for Brahms’ Concerto by Joachim"
+      year: 1929
+      publisher: "Simrock, Berlin"
+      reviser: "Ossip Schimirlin"
+
+    - opus: "Op. 26"
+      title: "Analytical Studies for Etudes-Caprices by R. Kreutzer"
+      years: "1932-1933"
+      publisher: "Oldřich Pazdírek, Brno"
+      books_count: 4
+
+    - opus: "Unnumbered"
+      title: "Analytical Studies for Concerto in a, Op. 53 by Antonín Dvořák"
+      status: "manuscript"
+      owner: "Simrock, Berlin (copyright)"
