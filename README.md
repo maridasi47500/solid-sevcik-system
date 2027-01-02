@@ -107,3 +107,4 @@ Si la grande majorité de vos extraits LilyPond suivent une logique mathématiqu
 * **La solution :** Programmez un petit script (en Python par exemple) qui lit votre YAML léger (sans les balises `codelilypond`) et va chercher automatiquement le fichier LilyPond correspondant sur votre disque dur en se basant sur le numéro de l'opus, du livre et de l'exercice.
 
 ---
+- des tbale que pour la theorie musicale relie relational table , ce qui est en 3D le violon 3D demanche, coup d'archet etc (mi pression vitesse/ou nom technique)croche rythm,e staccato /rythme et coup d'archet, intervalle: demanché pour le violon ou tremolo ou accord, tout est toujours dans le time signature, key_signature
