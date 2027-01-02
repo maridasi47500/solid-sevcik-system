@@ -1,4 +1,15 @@
 Rails.application.routes.draw do
+  get "catalog/hello"
+  root 'catalog#index'
+  
+  resources :catalog, only: [:index] do
+    collection do
+      get 'navigate' # Pour creuser dans l'arborescence
+      get 'edit_node' # Formulaire pour ajouter time_signature / key_signature
+      patch 'update_node' # Enregistre les modifications dans le YAML
+      post 'generate_lilypond' # Crée le fichier .ly et prépare Frescobaldi
+    end
+  end
   resources :passage_blocs_lies
   resources :oeuvres_passages
   resources :catalogue_blocs

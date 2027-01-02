@@ -63,3 +63,47 @@ CREATE TABLE tonalities (
 ```
 
 C'est une excellente approche, car elle rend la base de données beaucoup plus facile à maintenir, à interroger et à comprendre sur le long terme.
+C'est un problème très courant : structurer un catalogue complet de partitions techniques (comme l'œuvre monumentale d'Otakar Ševčík) dans un fichier YAML devient vite un travail herculéen et difficile à maintenir si l'on essaie de tout imbriquer et de coder les partitions LilyPond en même temps.
+
+Pour simplifier la saisie et séparer la structure de la base de données musicale, voici **trois solutions** adaptées à différents niveaux de complexité :
+
+---
+
+### Solution 1 : Déporter les extraits LilyPond dans des fichiers externes
+
+Plutôt que d'écrire le code LilyPond directement au milieu de la hiérarchie YAML, stockez vos snippets de code dans des fichiers séparés (`.ly`) ou dans une section dédiée à la fin du YAML, et référencez-les simplement par un identifiant.
+
+* **Avantage :** Votre YAML reste léger, lisible et se concentre uniquement sur la structure (opus, livres, exercices). Vous pouvez éditer votre musique dans un vrai éditeur LilyPond sans tout casser.
+* **Exemple d'implémentation :**
+
+```yaml
+- number: 11
+  title: "practice both legato and detach"
+  positions: 
+    - number: "3e et 4e position"
+      variations:
+        - id: "sev_op6_b2_p7_s11_v1"
+          ref_lilypond: "snippets/op6_book2_ex11.ly"
+
+```
+
+---
+
+### Solution 2 : Utiliser un format tabulaire ou CSV pour les gros volumes de données
+
+Pour des méthodes répétitives comme celles de Ševčík (des centaines d'exercices avec des structures similaires), le YAML hiérarchique profond devient lourd à écrire à la main.
+
+* **La solution :** Conserver uniquement le sommaire général (Opus, Livres, Titres principaux) en YAML, et gérer les listes d'exercices détaillés dans un tableau (type **CSV** ou tableur Excel/Google Sheets), plus rapide à remplir.
+* **Exemple de structure CSV simplifiée :**
+`Opus, Livre, Partie, Etude, Titre, Fichier_Lilypond`
+`Op. 6, 2, 7, 11, practice both legato and detach, ex11.ly`
+
+---
+
+### Solution 3 : Automatiser par convention de nommage
+
+Si la grande majorité de vos extraits LilyPond suivent une logique mathématique ou séquentielle (par exemple : `opus6_livre2_exercice11.ly`), **arrêtez de les écrire dans le YAML**.
+
+* **La solution :** Programmez un petit script (en Python par exemple) qui lit votre YAML léger (sans les balises `codelilypond`) et va chercher automatiquement le fichier LilyPond correspondant sur votre disque dur en se basant sur le numéro de l'opus, du livre et de l'exercice.
+
+---

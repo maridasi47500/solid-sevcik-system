@@ -1,0 +1,34 @@
+<h1>Navigation dans le Catalogue Ševčík</h1>
+
+<p>Position actuelle : <code><%= @path_params.join(' > ') %></code></p>
+
+<% if @current_data.is_a?(Hash) || @current_data.is_a?(Array) %>
+  <ul>
+    <% @current_data.each_with_index do |(key, value), index| %>
+      <li>
+        <% next_path = @path_params + [key] %>
+        <%= link_to key, navigate_catalog_path(path: next_path) %>
+      </li>
+    <% end %>
+  </ul>
+<% else %>
+  <!-- Si on est arrivé au bout (sur l'exercice précis), on affiche le formulaire de remplissage -->
+  <div style="background: #f4f4f4; padding: 20px; border-radius: 8px;">
+    <h3>Modifier l'exercice sélectionné</h3>
+    <%= form_with url: update_node_catalog_path, method: :patch do |f| %>
+      <%= hidden_field_tag :path, @path_params.to_json %>
+      
+      <div>
+        <%= f.label :time_signature, "Métre (Time Signature - ex: 3/4, 4/4) :" %>
+        <%= f.text_field :time_signature, value: @current_data['time_signature'] %>
+      </div>
+
+      <div>
+        <%= f.label :key_signature, "Tonalité (Key Signature - ex: c \\major, g \\minor) :" %>
+        <%= f.text_field :key_signature, value: @current_data['key_signature'] %>
+      </div>
+
+      <%= f.submit "Enregistrer le YAML & Créer le LilyPond", class: "btn-primary" %>
+    <% end %>
+  </div>
+<% end %>
